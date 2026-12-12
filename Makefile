@@ -1,4 +1,4 @@
-BOOTSTRAP_VERSION=5.3.3
+BOOTSTRAP_VERSION=5.3.9
 BOOTSTRAP_ICONS_VERSION=1.13.1
 
 BOOTSTRAP_URL=https://github.com/twbs/bootstrap/releases/download/v${BOOTSTRAP_VERSION}/bootstrap-${BOOTSTRAP_VERSION}-dist.zip
