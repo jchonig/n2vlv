@@ -28,7 +28,7 @@ jobs:
           curl -sSL https://raw.githubusercontent.com/jchonig/net-checkin/main/net_checkin.html \
             -o docs/net_checkin.html
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       - uses: actions/jekyll-build-pages@v1
         with:
