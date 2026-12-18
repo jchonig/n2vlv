@@ -1,4 +1,4 @@
-FROM ruby:2.7.8-alpine@sha256:371668748735a808d1fd1c506878e09f40cb542ffc758cfa7eb124f90827e8d9
+FROM ruby:3.3-alpine@sha256:ecc84561df626b2053aa44529fd85489e516401eb55d0f3b972bfbd61ad62571
 
 ENV \
     LANG=en_US.UTF-8 \
@@ -12,7 +12,7 @@ RUN \
     echo "*** Install build dependencies ***" && \
     apk update && apk add --no-cache git && \
     echo "*** Install required packages ***" && \
-    apk add --no-cache --virtual .build_deps make build-base && \
+    apk add --no-cache --virtual .build_deps make build-base openssl-dev && \
     echo "*** Build jekyl ***" && \
     bundle config local.github-pages /src/gh/pages-gem && \
     bundle install --gemfile=/src/gh/pages-gem/Gemfile && \
