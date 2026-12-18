@@ -6,6 +6,9 @@ services:
     ports:
       - "4000:4000"
     container_name: n2vlv.net
+    # Repository for site.github metadata (no .git in the container)
+    environment:
+      PAGES_REPO_NWO: jchonig/n2vlv
     # Clear incremental build state so every start is a full rebuild
     command: sh -c "rm -rf _site .jekyll-metadata && exec jekyll serve --watch --drafts --incremental --host 0.0.0.0"
     develop:

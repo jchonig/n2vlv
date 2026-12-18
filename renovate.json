@@ -2,6 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "pinDigests": true,
+  "packageRules": [
+    {
+      "description": "Keep Ruby on the version actions/jekyll-build-pages uses for GitHub Pages; github-pages does not support Ruby 4",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ruby"],
+      "allowedVersions": "/^3\\.3($|[.-])/"
+    }
+  ],
   "pre-commit": {
     "enabled": true
   },
