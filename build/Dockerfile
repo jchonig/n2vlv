@@ -1,4 +1,4 @@
-FROM ruby:3.3-alpine@sha256:ecc84561df626b2053aa44529fd85489e516401eb55d0f3b972bfbd61ad62571
+FROM ruby:3.3-alpine@sha256:6a1f01fd95af6c4664654f3db2f152e21ee9ee4af4428221f7548bbffc88ab77
 
 ENV \
     LANG=en_US.UTF-8 \
